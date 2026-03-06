@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional College Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* --- அடிப்படை ஸ்டைல்கள் (Base Styles) --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body { background-color: #f8f9fa; color: #333; }
+        a { text-decoration: none; color: inherit; }
+
+        /* --- Top Bar (Social Media) --- */
+        .top-bar {
+            background-color: #0b1c3a; /* Dark Blue */
+            color: white;
+            padding: 5px 20px;
+            text-align: right;
+            font-size: 14px;
+        }
+        .top-bar i { margin-left: 15px; cursor: pointer; color: #f39c12; }
+
+        /* --- Header / Navigation --- */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo { font-size: 24px; font-weight: bold; color: #0b1c3a; }
+        .logo span { color: #f39c12; }
+        .nav-links { display: flex; gap: 20px; }
+        .nav-links a { font-weight: 600; text-transform: uppercase; font-size: 14px; }
+        .menu-btn { display: none; font-size: 24px; cursor: pointer; }
+
+        /* --- Alert Marquee --- */
+        .alert-bar {
+            background-color: #b8860b; /* Golden brown */
+            color: white;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* --- Hero Section (Main Image) --- */
+        .hero {
+            width: 100%;
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1200x600/0b1c3a/ffffff?text=College+Campus+Image') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+
+        /* --- About Section --- */
+        .about-section {
+            padding: 50px 10%;
+            background-color: white;
+            text-align: center;
+        }
+        .about-section h2 { font-size: 28px; color: #0b1c3a; margin-bottom: 20px; }
+        .about-section p { font-size: 16px; line-height: 1.6; color: #555; margin-bottom: 30px; text-align: justify; }
+        .btn-know-more {
+            background-color: #f39c12;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        /* --- Programmes Section --- */
+        .programmes {
+            padding: 50px 10%;
+            background-color: #0b1c3a;
+            color: white;
+            text-align: center;
+        }
+        .programmes h2 { margin-bottom: 15px; }
+        .cards-container {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background: white;
+            color: #333;
+            width: 300px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .card img { width: 100%; height: 200px; object-fit: cover; }
+        .card h3 { padding: 15px; font-size: 18px; }
+
+        /* --- Stats Section --- */
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            padding: 50px 10%;
+            background-color: white;
+            flex-wrap: wrap;
+        }
+        .stat-box { text-align: center; margin: 15px; }
+        .stat-box i { font-size: 40px; color: #f39c12; margin-bottom: 10px; }
+        .stat-box h3 { font-size: 24px; color: #0b1c3a; }
+
+        /* --- Footer --- */
+        .footer {
+            background-color: #0b1c3a;
+            color: white;
+            padding: 50px 10% 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+        .footer h4 { color: #f39c12; margin-bottom: 15px; }
+        .footer ul { list-style: none; }
+        .footer ul li { margin-bottom: 10px; font-size: 14px; }
+        .footer ul li a:hover { color: #f39c12; }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .menu-btn { display: block; }
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+     <div class="top-bar">
+
+<a href="https://www.facebook.com/yourcollege" target="_blank">
+<i class="fab fa-facebook-f"></i>
+</a>
+
+<a href="https://www.twitter.com/yourcollege" target="_blank">
+<i class="fab fa-twitter"></i>
+</a>
+
+<a href="https://www.instagram.com/yourcollege" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://www.linkedin.com/company/yourcollege" target="_blank">
+<i class="fab fa-linkedin-in"></i>
+</a>
+
+</div>
+
+    <header class="header">
+        <div class="logo">KSR<span>CE</span> Dummy Logo</div>
+        <nav class="nav-links">
+            <a href="https://ksrce.ac.in/">Home</a>
+            <a href="https://ksrce.ac.in/index.php/page?id=481&item=429">About</a>
+            <a href="https://ksrce.ac.in/index.php/page?id=539&item=481">Academics</a>
+            <a href="https://ksrce.ac.in/index.php/page?id=516&item=458">Placement</a>
+            <a href="https://ksrce.ac.in/index.php/page?id=518&item=460">Contact</a>
+        </nav>
+        <i class="fas fa-bars menu-btn"></i>
+    </header>
+
+    <div class="alert-bar">
+        <marquee>This institution got NAAC Accreditation with A++ grade and eligible courses are Accredited by NBA.</marquee>
+    </div>
+
+    <section class="hero">
+        <div>
+            <h1>Welcome to KSRCE</h1>
+            <p>Empowering minds for a better tomorrow.</p>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <h2>About KSRCE</h2>
+        <p>K.S.R. College of Engineering is an autonomous institution affiliated with Anna University, Chennai. Established in 2001 under the Aarthi Educational and Charitable Trust... The college has steadily grown in academic excellence and offers various UG and PG programmes.</p>
+        <button class="btn-know-more">KNOW MORE</button>
+    </section>
+
+    <section class="programmes">
+        <h2>Programmes</h2>
+        <p>Offering 13 Undergraduate, 12 Postgraduate, and 7 research centers.</p>
+        <div class="cards-container">
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200/0b1c3a/ffffff?text=Computer+Science" alt="CSE">
+                <h3>Computer Science & Design</h3>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200/0b1c3a/ffffff?text=Mechanical" alt="Mech">
+                <h3>Mechanical Engineering</h3>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200/0b1c3a/ffffff?text=AI+%26+Data+Science" alt="AI">
+                <h3>AI & Data Science</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-box">
+            <i class="fas fa-trophy"></i>
+            <h3>25</h3>
+            <p>Years of Excellence</p>
+        </div>
+        <div class="stat-box">
+            <i class="fas fa-user-graduate"></i>
+            <h3>15 K+</h3>
+            <p>Alumni Students</p>
+        </div>
+        <div class="stat-box">
+            <i class="fas fa-chalkboard-teacher"></i>
+            <h3>100 +</h3>
+            <p>Faculty with Ph.D</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div>
+            <h4>Academic</h4>
+            <ul>
+                <li><a href="http://www.ksruniv.edu/department">Departments</a></li>
+                <li><a href="http://www.ksruniv.edu/academic schedule">Academic Schedule</a></li>
+                <li><a href="http://www.ksruniv.edu/curriculam">Curriculum & Syllabus</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Campus</h4>
+            <ul>
+                <li><a href="https://share.google/eQXJFyDQoJ77ATx1v">Photo Gallery</a></li>
+                <li><a href="https://maps.app.goo.gl/iwoDHaQtk1yZ9JeNA">Location Map</a></li>
+                <li><a href="https://ksrce.ac.in/index.php/page?id=46&item=24">Facilities</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Contact Us</h4>
+            <ul>
+                <li><i class="fas fa-phone"></i> +91 12345 67890</li>
+                <li><i class="fas fa-envelope"></i> info@ksrce.ac.in</li>
+                <li><i class="fas fa-map-marker-alt"></i> Tiruchengode, Tamil Nadu</li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+</html>
